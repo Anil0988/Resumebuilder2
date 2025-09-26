@@ -4,10 +4,9 @@ import ResumePreview from './components/ResumePreview';
 import TemplateSelector from './components/TemplateSelector';
 import "./App.css";
 import {
-  saveResume,
+  saveResume, 
   downloadResumePDF
 } from './api';
-
 function App() {
   const [resumeData, setResumeData] = useState({
     fullName: '',
